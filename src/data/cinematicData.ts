@@ -56,7 +56,7 @@ export const PORTFOLIO_PROFILE = {
   githubUrl: 'https://github.com/parakandlabharath',
   linkedinUrl: 'https://www.linkedin.com/in/bharath-kumar-181316296/',
   resumeUrl: 'assets/resume.pdf',
-  profileImagePath: 'assets/images/profile.jpg',
+  profileImagePath: '/assets/aistudio/WhatsApp_Image_2026-12-12_at_12.40.14_PM_fb26ebb1.jpeg',
   // Replace with your real Formspree endpoint ID (e.g. https://formspree.io/f/your_form_id)
   formspreeEndpoint: 'https://formspree.io/f/YOUR_FORM_ID',
 };

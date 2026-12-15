@@ -120,15 +120,27 @@ export function CinematicAbout() {
               }`}
             >
               {!photoFailed ? (
-                <img
-                  src={PORTFOLIO_PROFILE.profileImagePath}
-                  alt="Portrait of Parakandla Bharath"
-                  width={300}
-                  height={300}
-                  loading="lazy"
-                  onError={() => setPhotoFailed(true)}
-                  className="h-full w-full rounded-[20px] object-cover"
-                />
+                <div className="relative h-full w-full overflow-hidden rounded-[20px] border border-white/10">
+                  <img
+                    src={PORTFOLIO_PROFILE.profileImagePath}
+                    alt="Portrait of Parakandla Bharath"
+                    width={300}
+                    height={300}
+                    loading="eager"
+                    onError={() => setPhotoFailed(true)}
+                    className="h-full w-full object-cover object-[50%_14%] brightness-95 contrast-105"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-[#08080b]/85 via-[#08080b]/25 to-transparent"
+                  />
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 p-4 text-left">
+                    <p className="text-sm font-semibold tracking-tight text-white">
+                      {PORTFOLIO_PROFILE.name}
+                    </p>
+                    <p className="text-[11px] text-white/70">Guntur, Andhra Pradesh · IST</p>
+                  </div>
+                </div>
               ) : (
                 <div className="glass-inner relative h-full w-full rounded-[20px] flex flex-col items-center justify-center gap-4 text-center px-6">
                   <div className="relative flex h-28 w-28 items-center justify-center rounded-full border border-[var(--accent)]/60 bg-[radial-gradient(circle_at_30%_30%,rgba(255,45,70,0.4),rgba(12,12,16,0.92))] shadow-[0_0_48px_rgba(255,45,70,0.3)]">
