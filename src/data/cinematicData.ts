@@ -55,7 +55,7 @@ export const PORTFOLIO_PROFILE = {
   educationShort: 'B.Tech CSE · KKR & KSR Institute of Technology and Sciences (2022–2026)',
   githubUrl: 'https://github.com/parakandlabharath',
   linkedinUrl: 'https://www.linkedin.com/in/bharath-kumar-181316296/',
-  resumeUrl: 'assets/resume.pdf',
+  resumeUrl: '/assets/resume.pdf',
   profileImagePath: '/assets/aistudio/WhatsApp_Image_2026-12-12_at_12.40.14_PM_fb26ebb1.jpeg',
   // Replace with your real Formspree endpoint ID (e.g. https://formspree.io/f/your_form_id)
   formspreeEndpoint: 'https://formspree.io/f/YOUR_FORM_ID',
@@ -100,7 +100,7 @@ export const BENTO_SKILLS: BentoSkillGroup[] = [
     title: 'Tools & Cloud',
     subtitle: 'Version control & learning foundations',
     span: 'md:col-span-7',
-    chips: ['Git', 'GitHub', 'AWS (fundamentals)', 'Google Cloud (fundamentals)', 'IBM'],
+    chips: ['Git', 'GitHub', 'AWS (fundamentals)', 'Google Cloud (fundamentals)'],
   },
 ];
 
@@ -118,7 +118,6 @@ export const CAROUSEL_PROJECTS: CarouselProject[] = [
     imageAlt: 'Code Quest Kanban task manager screenshot',
     tech: ['Java', 'Spring Boot', 'JPA', 'REST APIs'],
     githubUrl: 'https://github.com/parakandlabharath/Code-Quest',
-    todoNote: '[TODO: add live link + 2–3 key features]',
   },
   {
     id: 'price-tracker',
@@ -133,7 +132,6 @@ export const CAROUSEL_PROJECTS: CarouselProject[] = [
     imageAlt: 'Online Price Tracking System screenshot',
     tech: ['Node.js', 'JavaScript', 'REST APIs'],
     githubUrl: 'https://github.com/parakandlabharath/Online-price-tracking',
-    todoNote: '[TODO: add what it tracks + key features]',
   },
   {
     id: 'calculator',
@@ -147,7 +145,6 @@ export const CAROUSEL_PROJECTS: CarouselProject[] = [
     imagePath: 'assets/images/projects/calculator.png',
     imageAlt: 'Full-Stack Calculator App screenshot',
     tech: ['Java', 'Spring', 'HTML/CSS', 'JavaScript'],
-    todoNote: '[TODO: add repo link + what makes it special]',
   },
 ];
 
@@ -173,7 +170,6 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     location: 'Andhra Pradesh, India',
     details:
       'Hands-on internship focused on Java full-stack development fundamentals, connecting web interfaces to backend routes.',
-    todo: '[TODO: Add 2–3 things I built or learned there]',
   },
   {
     kind: 'Education',
@@ -185,20 +181,4 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
   },
 ];
 
-export const CERT_BADGES: CertBadge[] = [
-  {
-    provider: 'AWS',
-    label: 'Amazon Web Services',
-    todo: '[TODO: exact name + credential link]',
-  },
-  {
-    provider: 'Google Cloud',
-    label: 'Google Cloud Platform',
-    todo: '[TODO: exact name + credential link]',
-  },
-  {
-    provider: 'IBM',
-    label: 'IBM',
-    todo: '[TODO: exact name + credential link]',
-  },
-];
+export const CERT_BADGES: CertBadge[] = [];
