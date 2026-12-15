@@ -68,7 +68,8 @@ export function CinematicTimeline() {
           </div>
         </div>
 
-        {/* Certifications */}
+        {/* Show certifications only after exact names and credential links are verified. */}
+        {CERT_BADGES.length > 0 && (
         <div data-cinematic-reveal className="mt-14">
           <div className="mb-6 flex items-center gap-2.5 text-white">
             <Award className="h-5 w-5 text-[var(--accent)]" aria-hidden="true" />
@@ -84,6 +85,7 @@ export function CinematicTimeline() {
             ))}
           </div>
         </div>
+        )}
       </div>
     </section>
   );
