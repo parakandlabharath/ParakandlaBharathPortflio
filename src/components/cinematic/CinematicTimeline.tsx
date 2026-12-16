@@ -14,7 +14,7 @@ export function CinematicTimeline() {
           <div className="mb-4 flex items-center gap-3">
             <span className="h-px w-8 bg-[var(--accent)]" aria-hidden="true" />
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-white/60">
-              04 / Experience &amp; Education
+              04 / Experience, Education &amp; Activities
             </p>
           </div>
           <h2 id="experience-heading" className="chapter-title text-white">
@@ -68,7 +68,7 @@ export function CinematicTimeline() {
           </div>
         </div>
 
-        {/* Show certifications only after exact names and credential links are verified. */}
+        {/* Certification names are transcribed from the supplied résumé. */}
         {CERT_BADGES.length > 0 && (
         <div data-cinematic-reveal className="mt-14">
           <div className="mb-6 flex items-center gap-2.5 text-white">
@@ -80,7 +80,7 @@ export function CinematicTimeline() {
               <div key={cert.provider} className="glass rounded-[24px] p-5 sm:p-6">
                 <p className="text-lg font-bold tracking-tight text-white">{cert.provider}</p>
                 <p className="mt-1 text-sm text-[var(--text-secondary)]">{cert.label}</p>
-                <p className="mt-3 text-xs text-[var(--text-muted)]">{cert.todo}</p>
+                <p className="mt-3 text-xs text-[var(--text-muted)]">{cert.detail}</p>
               </div>
             ))}
           </div>
