@@ -86,7 +86,7 @@ export const BENTO_SKILLS: BentoSkillGroup[] = [
     title: 'Frontend',
     subtitle: 'Responsive layouts & browser requests',
     span: 'md:col-span-5',
-    chips: ['JavaScript', 'HTML', 'CSS'],
+    chips: ['JavaScript', 'HTML', 'CSS', 'React', 'TypeScript'],
   },
   {
     id: 'languages',
@@ -100,7 +100,7 @@ export const BENTO_SKILLS: BentoSkillGroup[] = [
     title: 'Tools & Cloud',
     subtitle: 'Version control & learning foundations',
     span: 'md:col-span-7',
-    chips: ['Git', 'GitHub', 'MySQL', 'React', 'TypeScript', 'Vite', 'Express', 'WebSockets'],
+    chips: ['Git', 'GitHub', 'MySQL', 'Vite', 'Express', 'WebSockets'],
   },
 ];
 
